@@ -27,7 +27,7 @@ Installation
 
 Clone the repository:
 
-    - git clone <repo-url>
+    - git clone https://github.com/the-box20/Mad-Libs-Generator.git
     - cd MadLibs_Generator
 
 Install dependencies (Pytest for tests):
@@ -39,9 +39,5 @@ How to Play
 
 The Mad Libs generator itself has no external dependencies.
 
-File Structure
-MadLibs_Generator/
-├─ madlibs.py           # Core library (template + random word engine)
-├─ tests/
 │  └─ test_madlibs.py   # Unit tests
 ├─ README.md
