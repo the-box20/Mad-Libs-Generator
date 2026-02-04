@@ -38,6 +38,3 @@ How to Play
     - python madlibs.py
 
 The Mad Libs generator itself has no external dependencies.
-
-│  └─ test_madlibs.py   # Unit tests
-├─ README.md
